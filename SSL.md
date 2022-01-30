@@ -18,7 +18,7 @@ Using a dedicated reverse proxy such as nginx or Apache is strongly recommended.
 +    cert: path/to/server.crt
 ```
 
-Using a proper certificate, ([letsencrypt's](https://letsencrypt.org/) is completely free to use and well-documented!), however you can generate your own certificate instead. It's just as secure, but your browser will most likely throw errors when you try to connect
+A properly signed certificate ([letsencrypt's](https://letsencrypt.org/) is completely free to use and well-documented!) recommended, however you can generate your own certificate instead. It's just as secure, but your browser will throw errors when you try to first connect.
 
 ## Generating self-signed certificates natively
 
